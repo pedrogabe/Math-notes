@@ -1,0 +1,17 @@
+{
+  "name": "math-notes",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Math Notes-style app: a UI-agnostic calculation core with terminal and web wrappers.",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test --experimental-strip-types \"src/core/**/*.test.ts\"",
+    "terminal": "node --experimental-strip-types src/wrappers/terminal/main.ts",
+    "web": "node --experimental-strip-types src/wrappers/web/serve.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.0",
+    "typescript": "^5.9.3"
+  }
+}

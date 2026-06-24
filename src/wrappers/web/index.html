@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Math Notes</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Math Notes</h1>
+      <p class="hint">
+        End a line with <code>=</code> to compute it. Write both sides
+        (<code>2 + 2 = 4 =</code>) to check an equality.
+      </p>
+
+      <!-- The editor: a real textarea for editing, with a pixel-aligned
+           overlay underneath for the inline result buttons / check marks. -->
+      <div class="editor">
+        <div id="overlay" class="overlay" aria-hidden="true"></div>
+        <textarea
+          id="note"
+          spellcheck="false"
+          autocomplete="off"
+        >2 + 3 x 4 =
+(10 - 2) / 4 =
+2 + 2 = 5 =
+1 = 2 = 3 =
+just a note</textarea>
+      </div>
+
+      <!-- The framework-agnostic message bar's DOM adapter renders here. -->
+      <div id="messagebar" class="messagebar">Ready</div>
+    </main>
+
+    <script type="module" src="./app.ts"></script>
+  </body>
+</html>
